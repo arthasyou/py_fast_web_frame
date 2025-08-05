@@ -7,4 +7,4 @@ ROOT_DIR="$(cd "$(dirname "$0")" && pwd)"
 export PYTHONPATH="$ROOT_DIR/src"
 
 # 启动 FastAPI 服务器
-uvicorn app.main:app --reload --host 127.0.0.1 --port 8000 --log-level info
+.venv/bin/uvicorn app.main:app --reload --host 127.0.0.1 --port 8000 --log-level info
